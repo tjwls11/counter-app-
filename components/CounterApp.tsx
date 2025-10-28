@@ -110,7 +110,7 @@ export default function CounterApp() {
   }, [isConnected])
 
   return (
-    <div className="max-w-md mx-auto bg-white dark:bg-gray-800 rounded-lg shadow-lg p-6">
+    <div className="max-w-md mx-auto bg-white dark:bg-gray-800 rounded-lg shadow-lg p-6 ">
       <h1 className="text-2xl font-bold text-center mb-6 text-gray-800 dark:text-white">
         블록체인 카운터
       </h1>
@@ -123,7 +123,7 @@ export default function CounterApp() {
           <button
             onClick={connectWallet}
             disabled={isLoading}
-            className="bg-blue-500 hover:bg-blue-600 disabled:bg-gray-400 text-white font-bold py-2 px-4 rounded transition-colors"
+            className="bg-indigo-500 hover:bg-indigo-600 disabled:bg-gray-400 text-white font-bold py-2 px-4 rounded transition-colors"
           >
             {isLoading ? '연결 중...' : '지갑 연결'}
           </button>
@@ -134,7 +134,7 @@ export default function CounterApp() {
             <p className="text-sm text-gray-500 dark:text-gray-400 mb-2">
               현재 카운터 값
             </p>
-            <div className="text-4xl font-bold text-blue-600 dark:text-blue-400">
+            <div className="text-4xl font-bold text-indigo-600 dark:text-indigo-400">
               {counter.toString()}
             </div>
           </div>
@@ -143,14 +143,14 @@ export default function CounterApp() {
             <button
               onClick={incrementCounter}
               disabled={isLoading}
-              className="bg-green-500 hover:bg-green-600 disabled:bg-gray-400 text-white font-bold py-2 px-4 rounded transition-colors"
+              className="bg-lime-500 hover:bg-green-600 disabled:bg-gray-400 text-white font-bold py-2 px-4 rounded transition-colors"
             >
               +
             </button>
             <button
               onClick={decrementCounter}
               disabled={isLoading}
-              className="bg-red-500 hover:bg-red-600 disabled:bg-gray-400 text-white font-bold py-2 px-4 rounded transition-colors"
+              className="bg-pink-600 hover:bg-red-600 disabled:bg-gray-400 text-white font-bold py-2 px-4 rounded transition-colors"
             >
               -
             </button>

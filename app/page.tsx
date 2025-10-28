@@ -5,11 +5,11 @@ export default function Home() {
     <div className="min-h-screen bg-gray-100 dark:bg-gray-900 py-8">
       <div className="container mx-auto px-4">
         <div className="text-center mb-8">
-          <h1 className="text-4xl font-bold text-gray-800 dark:text-white mb-2">
+          <h1 className="text-4xl font-bold text-gray-800 dark:text-white mb-2 mt-20">
             블록체인 카운터 앱
           </h1>
-          <p className="text-gray-600 dark:text-gray-300">
-            MetaMask를 사용하여 스마트 컨트랙트와 상호작용하세요
+          <p className="text-gray-600 dark:text-gray-300 text-sm mt-2 mb-4 font-bold">
+            정보보호학과 92313386 백서진
           </p>
         </div>
 
